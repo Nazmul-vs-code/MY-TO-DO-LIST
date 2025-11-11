@@ -1,0 +1,115 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: linear-gradient(135deg, #0d2c32, #1c8f4a 50%, #090247);
+  padding: 40px;
+}
+
+.header {
+  /* height: 100%;
+  width: 100%; */
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(41, 43, 10);
+  border: 2px solid black;
+  padding: 20px;
+  font-size: 28px;
+  border-radius: 15px;
+  box-shadow: #eff0ed;
+}
+
+
+.show-content {
+  background-color: white;
+  color: rgb(248, 7, 7);
+  margin-bottom: 10px;
+  padding: 10px;
+  /* Add some padding so the content isn't flush with the edges */
+  border: 1px solid #fffdfd;
+
+  /* --- THE FIX IS HERE --- */
+  display: flex;
+  /* Activates Flexbox layout */
+  justify-content: space-between;
+  /* Pushes items to opposite ends (left and right) */
+  align-items: center;
+  /* Vertically centers the items */
+  border-radius: 10px;
+}
+
+
+.cross {
+
+  font-size: 10px;
+  background-color: #ff087b;
+  /* Sets the background color to blue */
+  color: white;
+  /* Sets the text color to white */
+  border: none;
+  /* Removes the default border */
+  padding: 10px 20px;
+  /* Adds padding */
+  border-radius: 5px;
+
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2);
+}
+
+.cross:hover {
+  background-color: #005f7a;
+  box-shadow: 0 12px 24px 0 rgba(0, 0, 0, 0.3);
+}
+
+input {
+  background-color: pink;
+}
+
+#wrong-input {
+  color: red;
+  font-size: 11px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+  background-color: #d4edda;
+}
+
+
+.informations{
+  background-color: #121212;
+  color: cyan;
+  padding: 20px;
+  border-radius: 10px;
+  height: auto;
+  width: 220px;
+  text-align: center;
+  margin-left: 40px;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.4);
+
+}
+
+
+
+/* .main-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 40px;
+} */
+
+
+
+#list{
+  width: 100%;
+  padding: 15px;
+  overflow-y: auto;
+  max-height: 60vh;
+  padding-right: 5px;
+}

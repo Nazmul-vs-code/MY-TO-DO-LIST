@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  <div id="mainbox">
+    <div id="container" class="header ">
+      <h1 class="align-baseline fs-4" style="color: white;">My To-Do List 🧾</h1>
+      <p id="wrong-input"></p>
+      <input type="text" class="" id="input"><button id="submit" class="btn btn-primary">Submit</button>
+      <div id="list"></div>
+    </div>
+  </div>
+
+  <div class="informations">
+    <h2 style="color: red;"><u style="color: white;">Tsk board.</u></h2>
+    <p>Total tasks: <span id="total">0</span></p>
+    <p>compleation: <span id="compleation">0</span></p>
+    <p>remaining: <span id="remaining">0</span></p>
+    <button id="clearall" class="btn btn-danger">Clear All</button><button class="btn btn-primary" id="refresh">Refresh</button>
+
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
